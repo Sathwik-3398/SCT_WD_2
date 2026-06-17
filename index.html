@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Stopwatch - SkillCraft Technology</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Main Stopwatch Card -->
+        <div class="stopwatch-card">
+            <!-- Header -->
+            <div class="header">
+                <h1>⏱️ STOPWATCH</h1>
+                <p class="subtitle">Professional Timing Application</p>
+            </div>
+
+            <!-- Timer Display -->
+            <div class="timer-display">
+                <span class="time-segment" id="hours">00</span>
+                <span class="separator">:</span>
+                <span class="time-segment" id="minutes">00</span>
+                <span class="separator">:</span>
+                <span class="time-segment" id="seconds">00</span>
+                <span class="separator">:</span>
+                <span class="time-segment milliseconds" id="milliseconds">00</span>
+            </div>
+
+            <!-- Lap Counter -->
+            <div class="lap-counter">
+                <span id="lap-count">Laps: 0</span>
+            </div>
+
+            <!-- Control Buttons -->
+            <div class="button-group">
+                <button class="btn btn-start" id="startBtn" onclick="startStopwatch()">
+                    <i class="fas fa-play"></i> START
+                </button>
+                <button class="btn btn-pause" id="pauseBtn" onclick="pauseStopwatch()" disabled>
+                    <i class="fas fa-pause"></i> PAUSE
+                </button>
+                <button class="btn btn-reset" id="resetBtn" onclick="resetStopwatch()">
+                    <i class="fas fa-redo"></i> RESET
+                </button>
+                <button class="btn btn-lap" id="lapBtn" onclick="recordLap()" disabled>
+                    <i class="fas fa-flag"></i> LAP
+                </button>
+            </div>
+
+            <!-- Laps Section -->
+            <div class="laps-section">
+                <h2>Recorded Laps</h2>
+                <div class="laps-container" id="lapsContainer">
+                    <p class="no-laps">No laps recorded yet. Start the stopwatch and click LAP to record times!</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Developed by Sathwik | SkillCraft Technology Internship Task 02</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
